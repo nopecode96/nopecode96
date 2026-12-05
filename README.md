@@ -50,4 +50,4 @@ Most of this code is private (client and commercial work). The portfolio has the
 - **Head of Product & Tech, MyRobin.ID** (2021–2024): HR-tech platform acquired by BetterPlace; led 20+ people.
 - **Head of Tech, US DOJ ICITAP Indonesia** (2018–2021): crime-reporting system for the national police's women and children protection units.
 
-📫 [LinkedIn](https://linkedin.com/in/nlavanda) · [Portfolio](https://nopecode96.github.io)
+📫 [LinkedIn](https://linkedin.com/in/nlavanda) · [YouTube](https://www.youtube.com/@nopecode96) · [Portfolio](https://nopecode96.github.io)
